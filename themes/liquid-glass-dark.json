@@ -1,0 +1,63 @@
+{
+  "id": "liquid-glass-dark",
+  "label": "Liquid Glass",
+  "mode": "dark",
+  "seeds": {
+    // Deep nocturnal celadon-obsidian glass harmonized with Almond Blossom's sky
+    "background": "#0B1317",
+    "foreground": "#EEF2EC",
+    "primary": "#2B7A88",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#8ED1DB",
+
+    // Translucent smoked mineral glass & luminous ice-celadon specular bevels
+    "sidebar": "#0E1A20C2",
+    "card": "#14232BB3",
+    "homeGlow": "#7AB8BF2C",
+    "border": "#D8ECEB1E",
+    "cardBorder": "#E6F4F238",
+    "link": "#7BC8D6",
+    "success": "#7FC99B",
+    "warning": "#E6C27D",
+    "error": "#E89295",
+
+    // Strong contrast overrides preserving celadon glass warmth
+    "sidebarStrong": "#0C161BEB",
+    "cardStrong": "#121F26EB",
+    "borderStrong": "#D8ECEB36",
+    "cardBorderStrong": "#EAF6F454"
+  },
+  // Painterly syntax palette drawn from cerulean sky, sage stems, ivory petals & blush buds
+  "syntax": {
+    "comment": "#829DA3",
+    "punctuation": "#9DB4B7",
+    "property": "#9CD4DC",
+    "deleted": "#E89295",
+    "inserted": "#7FC99B",
+    "tag": "#E8A1A6",
+    "constant": "#E9C988",
+    "number": "#E9C988",
+    "string": "#8FD4AA",
+    "attrName": "#C5B9E6",
+    "builtin": "#C5B9E6",
+    "operator": "#AEC4C7",
+    "variable": "#E4EAE2",
+    "attrValue": "#8FD4AA",
+    "keyword": "#79C2D0",
+    "function": "#A6D4F0",
+    "className": "#B5D9C4",
+    "regex": "#7CD6D0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/almond-blossom-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/almond-blossom-dark-chat.jpg",
+      "rendering": "auto",
+      "opacity": 0.48
+    }
+  }
+}

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgSquircle" x1="14%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#285862"/>
+      <stop offset="50%" stop-color="#132A32"/>
+      <stop offset="100%" stop-color="#0B161B"/>
+    </linearGradient>
+
+    <radialGradient id="skyAura" cx="36%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#C9ECEE" stop-opacity="0.72"/>
+      <stop offset="44%" stop-color="#6FA7B0" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#12313B" stop-opacity="0.08"/>
+    </radialGradient>
+
+    <radialGradient id="orbFill" cx="36%" cy="26%" r="74%">
+      <stop offset="0%" stop-color="#F7F8EF" stop-opacity="0.90"/>
+      <stop offset="28%" stop-color="#B8DCDF" stop-opacity="0.56"/>
+      <stop offset="62%" stop-color="#4A8894" stop-opacity="0.46"/>
+      <stop offset="92%" stop-color="#1E4B56" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#DFF1F0" stop-opacity="0.78"/>
+    </radialGradient>
+
+    <linearGradient id="outerRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F9F4" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#9ACBD1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="specArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94"/>
+      <stop offset="55%" stop-color="#D7EBE8" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="petal" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="70%" stop-color="#E7EAD8" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#B8C8B4" stop-opacity="0.45"/>
+    </radialGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Apple-style squircle tile with ~10% safe margin -->
+  <rect x="24" y="24" width="208" height="208" rx="52" fill="url(#bgSquircle)"/>
+  <rect x="25" y="25" width="206" height="206" rx="51" fill="none" stroke="url(#outerRim)" stroke-width="2"/>
+
+  <!-- Soft celadon aura matching Almond Blossom's sky -->
+  <circle cx="128" cy="128" r="64" fill="url(#skyAura)" filter="url(#glow)"/>
+
+  <!-- Sculpted liquid glass lens sphere -->
+  <circle cx="128" cy="128" r="60" fill="url(#orbFill)"/>
+  <circle cx="128" cy="128" r="60" fill="none" stroke="url(#outerRim)" stroke-width="2"/>
+
+  <!-- Subtle almond blossom silhouette inside the glass lens -->
+  <g transform="translate(128 130) scale(0.92)" opacity="0.88">
+    <ellipse cx="0" cy="-16" rx="8" ry="13" fill="url(#petal)"/>
+    <ellipse cx="15" cy="-5" rx="8" ry="13" transform="rotate(72 15 -5)" fill="url(#petal)"/>
+    <ellipse cx="9" cy="13" rx="8" ry="13" transform="rotate(144 9 13)" fill="url(#petal)"/>
+    <ellipse cx="-9" cy="13" rx="8" ry="13" transform="rotate(216 -9 13)" fill="url(#petal)"/>
+    <ellipse cx="-15" cy="-5" rx="8" ry="13" transform="rotate(288 -15 -5)" fill="url(#petal)"/>
+    <circle cx="0" cy="0" r="5" fill="#E8C988" opacity="0.92"/>
+  </g>
+
+  <!-- Tilted optical refraction ring -->
+  <ellipse cx="128" cy="128" rx="53" ry="29" transform="rotate(-24 128 128)"
+           fill="none" stroke="url(#specArc)" stroke-width="1.6" opacity="0.68"/>
+
+  <!-- Crisp top-left liquid specular highlight -->
+  <path d="M88,108 C94,88 112,78 134,79" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.92"/>
+  <circle cx="104" cy="96" r="5" fill="#FFFFFF" opacity="0.90"/>
+  <!-- Lower-right celadon caustic bounce -->
+  <path d="M168,144 C162,164 146,175 124,175" fill="none" stroke="#A7E0DE" stroke-width="2.4" stroke-linecap="round" opacity="0.68"/>
+</svg>

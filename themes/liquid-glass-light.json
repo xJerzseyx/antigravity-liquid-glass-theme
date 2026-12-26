@@ -1,0 +1,63 @@
+{
+  "id": "liquid-glass-light",
+  "label": "Liquid Glass",
+  "mode": "light",
+  "seeds": {
+    // Warm porcelain-celadon studio glass inspired by gallery paper & frosted optics
+    "background": "#F3F6F4",
+    "foreground": "#152226",
+    "primary": "#1F6875",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1B5E6B",
+
+    // Translucent milk-glass cards & architectural slate-celadon bevel hairlines
+    "sidebar": "#EBF1F0B8",
+    "card": "#FCFDFCB8",
+    "homeGlow": "#78A5AA2E",
+    "border": "#1B40461A",
+    "cardBorder": "#1B404626",
+    "link": "#1D6673",
+    "success": "#266B47",
+    "warning": "#875C12",
+    "error": "#9E3342",
+
+    // Strong contrast overrides preserving porcelain-celadon serenity
+    "sidebarStrong": "#EDF2F1EB",
+    "cardStrong": "#FFFFFFED",
+    "borderStrong": "#1B404630",
+    "cardBorderStrong": "#1B40463F"
+  },
+  // Refined botanical-mineral syntax palette (every token >= 5.0:1 AA)
+  "syntax": {
+    "comment": "#546E73",
+    "punctuation": "#4C6469",
+    "property": "#1E6075",
+    "deleted": "#9E3342",
+    "inserted": "#266B47",
+    "tag": "#943248",
+    "constant": "#875410",
+    "number": "#875410",
+    "string": "#216642",
+    "attrName": "#5F4A8E",
+    "builtin": "#5F4A8E",
+    "operator": "#395257",
+    "variable": "#1A2B30",
+    "attrValue": "#216642",
+    "keyword": "#155F70",
+    "function": "#21537E",
+    "className": "#226152",
+    "regex": "#166468"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/almond-blossom-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/almond-blossom-light-chat.jpg",
+      "rendering": "auto",
+      "opacity": 0.30
+    }
+  }
+}
